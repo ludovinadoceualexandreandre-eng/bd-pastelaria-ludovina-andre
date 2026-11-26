@@ -2,7 +2,7 @@
 
 * **Instituição:** Universidade Licungo — Licenciatura em Informática (2º Ano)
 * **Disciplina:** Tecnologias de Base de Dados
-* **Estudante:** [O Teu Nome Completo]
+* **Estudante:** Ludovina do Céu Alexandre André 
 * **Vídeo (YouTube):** [Colar link do vídeo]
 
 ## 1. Descrição
